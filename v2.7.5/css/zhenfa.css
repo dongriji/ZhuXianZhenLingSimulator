@@ -1,0 +1,536 @@
+@CHARSET "UTF-8";
+body {
+	background: url("../image/backgroundimg.jpg") no-repeat;
+	margin: 0;
+	padding: 0;
+}
+
+.zhenfa {
+	margin: 0 auto;
+	width: 1300px;
+	position: relative;
+}
+
+.zhenfa-1 {
+	height: 30px;
+	position: relative;
+	color: #F2AA0A;
+}
+
+.zhenfa-1-1 {
+	float: left;
+	height: 30px;
+	line-height: 30px;
+}
+
+.zhenfa-1-2 {
+	float: right;
+	height: 30px;
+	text-align: right;
+	line-height: 30px;
+	font-size: 14px;
+	color: #F2AA0A;
+}
+
+.zhenfa-2 {
+	width: 500px;
+	height: 620px;
+	float: left;
+	border: 2px solid #303B40;
+	position: relative;
+}
+
+.zhenfa-2-1 {
+	width: 500px;
+	background-color: #1D3B3A;
+	height: 20px;
+	text-align: center;
+	color: #DDDDAE;
+}
+
+.zhenfa-2-2 {
+	background: url("../image/2.jpg") no-repeat;
+	height: 600px;
+	width: 500px;
+	position: absolute;
+}
+
+.zhenfa-2-3 {
+	width: 500px;
+	background-color: #1D3B3A;
+	height: 20px;
+	color: #DDDDAE;
+	position: relative;
+	top: 602px;
+}
+
+.zhenfa-2-3-1 {
+	width: 70px;
+	color: white;
+	text-align: center;
+	float: left;
+	height: 20px;
+	line-height: 20px;
+	font-size: 13px;
+}
+
+.zhenfa-2-3-2 {
+	width: 80px;
+	color: white;
+	text-align: center;
+	float: left;
+	cursor: pointer;
+	height: 18px;
+	font-size: 12px;
+	line-height: 18px;
+	background-color: #127444;
+	margin-left: 20px;
+	border-radius: 3px;
+	border: 1px solid #0A1A1F;
+}
+
+.zhenfa-2-3-3 {
+	width: 70px;
+	color: white;
+	text-align: center;
+	float: left;
+	cursor: pointer;
+	height: 18px;
+	font-size: 12px;
+	line-height: 18px;
+	background-color: #161B43;
+	margin-left: 15px;
+	border-radius: 3px;
+	border: 1px solid #0A1A1F;
+}
+
+.zhenfa-2-3-4 {
+	width: 80px;
+	background-color: rebeccapurple;
+}
+
+.zhenfa-3 {
+	width: 250px;
+	height: 620px;
+	float: left;
+	border: 2px solid #303B40;
+}
+
+.zhenfa-3-1 {
+	width: 250px;
+	background-color: #1D3B3A;
+	height: 20px;
+	text-align: center;
+	color: #DDDDAE;
+}
+
+.zhenfa-3-2 {
+	background-color: #314448;
+	height: 600px;
+	float: left;
+	width: 250px;
+}
+
+.zhenfa-3-2-1 {
+	height: 570px;
+	width: 220px;
+	border: 1px solid #1C2628;
+	border-radius: 3px;
+	margin-top: 10px;
+	margin-left: 8px;
+	color: #D6B14A;
+	padding: 5px;
+	font-size: 13px;
+	line-height: 16px;
+}
+
+.zhenfa-4 {
+	width: 320px;
+	height: 620px;
+	float: left;
+	border: 2px solid #303B40;
+}
+
+.zhenfa-4-1 {
+	width: 320px;
+	background-color: #1D3B3A;
+	height: 20px;
+	text-align: center;
+	color: #DDDDAE;
+}
+
+.zhenfa-4-2 {
+	background-color: #314448;
+	height: 600px;
+	float: left;
+	width: 320px;
+}
+
+.zhenfa-4-2-1 {
+	height: 570px;
+	width: 290px;
+	border: 1px solid #1C2628;
+	border-radius: 3px;
+	margin-top: 10px;
+	margin-left: 8px;
+	color: #D6B14A;
+	padding: 5px;
+	font-size: 12px;
+}
+
+.zhenfa-5 {
+	width: 200px;
+	height: 620px;
+	float: left;
+	border: 2px solid #303B40;
+}
+
+.zhenfa-5-1 {
+	width: 200px;
+	background-color: #1D3B3A;
+	height: 20px;
+	text-align: center;
+	color: #DDDDAE;
+}
+
+.zhenfa-5-2 {
+	background-color: #314448;
+	height: 600px;
+	float: left;
+	width: 200px;
+}
+
+.zhenfa-5-2-1 {
+	height: 570px;
+	width: 170px;
+	border: 1px solid #1C2628;
+	border-radius: 3px;
+	margin-top: 10px;
+	margin-left: 8px;
+	color: #D6B14A;
+	padding: 5px;
+	font-size: 12px;
+}
+
+.personageCard {
+	width: 120px;
+	height: 196px;
+	background: url("../image/card_add.png") no-repeat;
+	position: absolute;
+	cursor: pointer;
+	border: 0px solid #0D4676;
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+}
+
+.magicWeaponCard {
+	width: 23px;
+	height: 40px;
+	background: url("../image/fb_add.png") no-repeat;
+	position: absolute;
+	cursor: pointer;
+	color: white;
+}
+
+.xiuZhenDengJiCss {
+	width: 20px;
+	height: 20px;
+	background-color: #C53A7E;
+	float: left;
+	color: white;
+	font-size: 14px;
+	font-weight: bold;
+	text-align: center;
+	line-height: 20px;
+	letter-spacing: 1px;
+}
+
+.jinJieDengJiCss {
+	width: 20px;
+	height: 20px;
+	background-color: #251A18;
+	float: left;
+	color: white;
+	font-size: 14px;
+	font-weight: bold;
+	text-align: center;
+	line-height: 20px;
+	letter-spacing: 1px;
+}
+
+.clearCss {
+	width: 15px;
+	height: 15px;
+	float: right;
+	color: red;
+	font-size: 14px;
+	text-align: center;
+	line-height: 20px;
+	cursor: pointer;
+	background-color: transparent;
+}
+
+.clearCssFb {
+	width: 20px;
+	height: 20px;
+	float: left;
+	color: red;
+	font-size: 14px;
+	text-align: center;
+	line-height: 20px;
+	cursor: pointer;
+	background-color: transparent;
+}
+
+.mouseoverCss {
+	border: 0px solid #EBBE42;
+}
+
+.mouseclickCss {
+	border: 0px solid #E07621;
+}
+
+.cardChoice {
+	position: absolute;
+	z-index: 999;
+	width: 100%;
+	height: 100%;
+	display: none;
+}
+
+.addCardImg1 {
+	width: 30px;
+	margin-top: 45px;
+}
+
+.addCardImg2 {
+	width: 15px;
+	margin-top: 10px;
+	margin-left: 2px;
+}
+
+.cardDelete {
+	width: 15px;
+}
+
+iframe {
+	width: 100%;
+	height: 100%;
+	border: none;
+}
+
+.offsetCard {
+	background-color: #314c50;
+	color: #cfa43c;
+	font-size: 12px;
+	height: 735px;
+	line-height: 16px;
+	padding: 10px;
+	width: 300px;
+	filter: alpha(opacity=90);
+	-moz-opacity: 0.9;
+	-khtml-opacity: 0.9;
+	opacity: 0.9;
+	z-index: 999;
+	position: absolute;
+	display: none;
+}
+
+.zhenfa-compare {
+	width: 1280px;
+	margin: 20px auto;
+}
+
+.zhenfa-compare-1 {
+	border: 2px solid #303b40;
+	float: left;
+	height: 660px;
+	width: 250px;
+	background-color: #314448;
+}
+
+.zhenfa-compare-1-1 {
+	background-color: #1d3b3a;
+	color: #ddddae;
+	height: 20px;
+	text-align: center;
+	width: 250px;
+	position: relative;
+}
+
+.zhenfa-compare-1-1-1 {
+	width: 250px;
+	position: absolute;
+}
+
+.zhenfa-compare-1-1-2 {
+	width: 20px;
+	position: absolute;
+	right: 0;
+}
+
+.zhenfa-compare-1-1-2 img {
+	width: 20px;
+	cursor: pointer;
+}
+
+.zhenfa-compare-1-2 {
+	background-color: #314448;
+	float: left;
+	height: 120px;
+	width: 250px;
+}
+
+.zhenfa-compare-1-2-1 {
+	width: 120px;
+	margin-left: 5px;
+	float: left;
+	height: 30px;
+	line-height: 30px;
+	color: white;
+}
+
+.zhenfa-compare-1-3 {
+	border: 1px solid #1c2628;
+	border-radius: 3px;
+	color: #d6b14a;
+	font-size: 13px;
+	height: 490px;
+	line-height: 16px;
+	margin-left: 8px;
+	margin-top: 10px;
+	padding: 5px;
+	width: 220px;
+	float: left;
+}
+
+.cardName {
+	float: left;
+	width: 115px;
+	font-size: 14px;
+	font-weight: bold;
+	text-align: center;
+}
+
+.cardParam {
+	float: left;
+	width: 40px;
+}
+
+.cardLabel {
+	width: 40px;
+	text-align: center;
+	line-height: 20px;
+	font-size: 12px;
+	font-weight: normal;
+	background-color: cornflowerblue;
+}
+
+.cardParam input {
+	width: 40px;
+	border: none;
+	height: 20px;
+	text-align: center;
+	line-height: 20px;
+	background-color: #C53A7E;
+}
+
+.cardUp, .cardDown {
+	width: 20px;
+	height: 20px;
+	text-align: center;
+	line-height: 20px;
+	font-size: 16px;
+	background-color: crimson;
+	float: left;
+	color: white;
+}
+
+.cardDown {
+	background-color: #05D321;
+}
+
+.cpc{
+	width: 85%;
+	height: 75%;
+	position: fixed;
+	top: 0;
+	left: 7%;
+	display: none;
+	background-color: #314448;
+}
+
+.shade{
+	width: 100%;
+	height: 100%;
+	background-color: #333333;
+	opacity: 0.5;
+	z-index: 1;
+}
+
+.cpcContent{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 50px;
+}
+
+.cpcContent table{
+	width: 80%;
+	margin-left: 10%;
+	z-index: 2;
+	color: white;
+	min-width: 800px;
+	line-height: 25px;
+}
+
+.cpcContent thead,.cpcContent tbody{
+	text-align: center;
+}
+
+.cpcContent .title{
+	width: 100%;
+	height: 50px;
+	line-height: 50px;
+}
+
+.cpcContent tbody tr td span{
+	cursor: pointer;
+}
+
+.chaxun-3 {
+	width: 1000px;
+	height: 812px;
+	margin-left: auto;
+	margin-right: auto;
+	border: 2px solid #303B40;
+}
+
+.chaxun-3-1 {
+	width: 1000px;
+	background-color: #1D3B3A;
+	height: 20px;
+	text-align: center;
+	color: #DDDDAE;
+}
+
+.chaxun-3-2 {
+	background-color: #314448;
+	height: 792px;
+	float: left;
+	width: 1000px;
+}
+
+.chaxun-3-2-1 {
+	height: 762px;
+	width: 975px;
+	border: 1px solid #1C2628;
+	border-radius: 3px;
+	margin-top: 10px;
+	margin-left: 8px;
+	color: #D6B14A;
+	padding: 5px;
+	font-size: 13px;
+	line-height: 16px;
+}
